@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ColorPalette {
-  static const Color primaryColor = Color(0xFF002D26);      // Verde oscuro
+  static const Color primaryColor = Color(0xFF99BB99);      // Verde oscuro
   static const Color secondaryColor = Color(0xFFF3F3F3);    // Crema (#f3f3f3)
   static const Color cream = Color(0xFFFFF1BE);             // Crema claro
 

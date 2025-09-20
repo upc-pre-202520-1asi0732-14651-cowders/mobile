@@ -31,7 +31,7 @@ class _BreedCupertinoPickerState extends State<BreedCupertinoPicker> {
   Future<void> _loadBreeds() async {
     try {
       final response = await http.get(
-        Uri.parse('https://6860c2b18e7486408443ec9c.mockapi.io/Breeds'),
+        Uri.parse('https://my-json-server.typicode.com/OscarGAV/moobile-breeds-2025/breeds'),
       );
 
       if (response.statusCode == 200) {
@@ -39,7 +39,7 @@ class _BreedCupertinoPickerState extends State<BreedCupertinoPicker> {
         final List<String> loadedBreeds = ['Seleccionar raza'];
         
         for (var item in data) {
-          loadedBreeds.add(item['breed'] as String);
+          loadedBreeds.add(item['name'] as String);
         }
 
         if (mounted) {

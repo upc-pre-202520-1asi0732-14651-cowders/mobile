@@ -272,7 +272,7 @@ class PermissionService {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'VacApp necesita los siguientes permisos para funcionar correctamente:',
+                'Moobile necesita los siguientes permisos para funcionar correctamente:',
                 style: TextStyle(fontSize: 16, height: 1.4),
               ),
               SizedBox(height: 16),

@@ -624,7 +624,7 @@ class _ProfilePageState extends State<ProfilePage> {
                                       const SizedBox(width: 12),
                                       Expanded(
                                         child: Text(
-                                          '¡Gracias por usar VacApp!\nEsperamos verte pronto.',
+                                          '¡Gracias por usar Moobile!\nEsperamos verte pronto.',
                                           textAlign: TextAlign.center,
                                           style: TextStyle(
                                             color: Colors.grey.shade700,

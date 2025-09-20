@@ -160,7 +160,7 @@ class _WelcomeHeaderState extends State<WelcomeHeader> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'VacApp',
+                          'Moobile',
                           style: TextStyle(
                             fontSize: 28,
                             fontWeight: FontWeight.bold,
@@ -637,7 +637,7 @@ class _WelcomeHeaderState extends State<WelcomeHeader> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'VacApp',
+                  'Moobile',
                   style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w400,

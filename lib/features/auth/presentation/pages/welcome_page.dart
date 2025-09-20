@@ -163,7 +163,7 @@ class _WelcomePageState extends State<WelcomePage> with TickerProviderStateMixin
             // Parte superior con fondo verde y contenido central
             Column(
               children: [
-                // VacApp título en la parte superior - con fade animation
+                // Moobile título en la parte superior - con fade animation
                 FadeTransition(
                   opacity: _isExiting ? _exitFadeAnimation : _fadeAnimation,
                   child: SlideTransition(
@@ -173,7 +173,7 @@ class _WelcomePageState extends State<WelcomePage> with TickerProviderStateMixin
                     child: Padding(
                       padding: const EdgeInsets.only(top: 40, bottom: 20),
                       child: const Text(
-                        "VacApp",
+                        "Moobile",
                         style: TextStyle(
                           fontSize: 42,
                           fontWeight: FontWeight.bold,

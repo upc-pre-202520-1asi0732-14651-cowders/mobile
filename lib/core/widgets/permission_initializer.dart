@@ -110,7 +110,7 @@ class _PermissionInitializerState extends State<PermissionInitializer> {
               ),
               const SizedBox(height: 24),
               const Text(
-                'VacApp',
+                'Moobile',
                 style: TextStyle(
                   fontSize: 28,
                   fontWeight: FontWeight.bold,

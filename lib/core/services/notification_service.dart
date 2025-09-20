@@ -79,7 +79,7 @@ class NotificationService {
         AndroidNotificationDetails(
       'vacapp_channel',
       'VacApp Notifications',
-      channelDescription: 'Notificaciones de VacApp para recordatorios de vacunación',
+      channelDescription: 'Notificaciones de Moobile para recordatorios de vacunación',
       importance: Importance.max,
       priority: Priority.high,
       icon: '@mipmap/ic_launcher',
@@ -120,7 +120,7 @@ class NotificationService {
         AndroidNotificationDetails(
       'vacapp_scheduled_channel',
       'VacApp Scheduled Notifications',
-      channelDescription: 'Notificaciones programadas de VacApp',
+      channelDescription: 'Notificaciones programadas de Moobile',
       importance: Importance.max,
       priority: Priority.high,
       icon: '@mipmap/ic_launcher',
@@ -170,7 +170,7 @@ class NotificationService {
   Future<void> showWelcomeNotification(String username) async {
     await showNotification(
       id: 1,
-      title: '¡Bienvenido a VacApp!',
+      title: '¡Bienvenido a Moobile!',
       body: 'Hola $username, tu cuenta ha sido configurada exitosamente.',
       payload: 'welcome',
     );

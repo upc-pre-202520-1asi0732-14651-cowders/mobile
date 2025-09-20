@@ -127,7 +127,7 @@ class _AppInitializerState extends State<AppInitializer> {
                 ),
                 const SizedBox(height: 16),
                 const Text(
-                  'VacApp necesita ciertos permisos para funcionar correctamente. Puedes otorgarlos en cualquier momento desde la configuración de la aplicación.',
+                  'Moobile necesita ciertos permisos para funcionar correctamente. Puedes otorgarlos en cualquier momento desde la configuración de la aplicación.',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 16,

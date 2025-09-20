@@ -9,8 +9,8 @@ import 'package:vacapp/features/vaccines/data/models/vaccines_dto.dart';
 
 class VaccinesService {
   Future<String> uploadImageToCloudinary(File imageFile) async {
-    const cloudName = 'dgcgdxn0u';         // ⚠️ tu cloud_name
-    const uploadPreset = 'vacapp_unsigned'; // ⚠️ tu upload_preset
+    const cloudName = 'dp7xsspv6';         // ⚠️ tu cloud_name
+    const uploadPreset = 'moobile_unsigned'; // ⚠️ tu upload_preset
 
     final uri = Uri.parse('https://api.cloudinary.com/v1_1/$cloudName/image/upload');
 

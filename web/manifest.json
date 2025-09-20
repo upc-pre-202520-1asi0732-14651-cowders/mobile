@@ -1,6 +1,6 @@
 {
-    "name": "VacApp",
-    "short_name": "VacApp",
+    "name": "Moobile",
+    "short_name": "Moobile",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
